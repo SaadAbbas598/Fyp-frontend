@@ -33,7 +33,7 @@ function useTooltip() {
 }
 
 /**
- * Horizontal bars, one per item, each directly labelled with its value.
+ * Horizontal bars, one  per item, each directly labelled with its value.
  * items: [{ key, label, value, color, icon?, sub? }]
  */
 export function HBarChart({ items, format = (v) => v, max, ariaLabel }) {
